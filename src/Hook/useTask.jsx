@@ -22,7 +22,10 @@ const useTask = () => {
     setTasks((prev) => prev.filter((task) => task.id !== id));
   };
 
-  const updateTask = () => {};
+  const updateTask = ({id,title,isDone}) => {
+    setTasks((prev) =>
+    prev.map((task) => task.id === id ? {...task,title,isDone} : task))
+  };
 
   return [tasks, addTask, deleteTask, updateTask];
 };

@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Nontown",
+    "description": "Website streaming dengan tampilan UI yang modern dan responsif, terhubung dengan database TMDB, dengan fitur pencarian, watchlist, dan rating.",
+    "image": "https://res.cloudinary.com/dgd5hddmx/image/upload/v1784367224/nontown_ukcmqy.png",
+    "tags": ["Next.js", "TMDB API", "Tailwind CSS", "Vercel"],
+    "demoUrl": "https://nontown.vercel.app",
+    "githubUrl": "https://github.com/LyanDSam/NONTOWN",
+    "featured": true,
+    "status": "building"
+  },
+  {
+    "id": 2,
+    "title": "Ratingku",
+    "description": "Website rating yang terhubung dengan supabase dan TMDB API, dengan fitur pencarian, watchlist, dan rating.",
+    "image": "https://res.cloudinary.com/dgd5hddmx/image/upload/v1784367320/ratingku_whsfyv.png",
+    "tags": ["HTML5 Canvas","CSS" ,"JavaScript", "TMDB API","Supabase","Netlify"],
+    "demoUrl": "https://ratingku.netlify.app",
+    "githubUrl": "https://github.com/FourCodeBlack/ratingku",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Pokelu",
+    "description": "Website komunitas yang terhubung dengan firebase dan TCG POKEMON API, dengan fitur pencarian, watchlist, rating, chat, forum, dan marketplace.",
+    "image": "https://res.cloudinary.com/dgd5hddmx/image/upload/v1784367883/1779331249516_chhmi1.jpg",
+    "tags": ["Laravel", "TCG POKEMON API", "Firebase", "PHP","Blade","Figma"],
+    "githubUrl": "https://github.com/FourCodeBlack/pokelu",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Cafeku",
+    "description": "Aplikasi android untuk memesan makanan dan minuman. Katalog cafe.",
+    "image": "https://res.cloudinary.com/dgd5hddmx/image/upload/v1784368455/WhatsApp_Image_2026-07-18_at_4.50.45_PM_foks6j_igwaul.jpg",
+    "tags": ["Android","XML", "Java"],
+    "githubUrl": "https://github.com/baguskrisna-dcotor/Cafeku",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "Simple Smart Home Dashboard",
+    "description": "Dashboard untuk mengontrol dan memantau kondisi ruangan rumah dengan tampilan UI yang modern dan responsif yang terbuhung dengan Blynk.",
+    "image": "https://vccmurah.net/wp-content/uploads/2025/05/blynk-2.png",
+    "tags": ["Arduino", "Blynk","C", "IoT"],
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "Live Forum",
+    "description": "Forum umum untuk berinteraksi antar pengguna.",
+    "image": "https://res.cloudinary.com/dgd5hddmx/image/upload/v1784369504/Screenshot_2026-07-18_171104_bumrpl.png",
+    "tags": ["React", "Supabase", "Tailwind CSS", "Vercel", "RealtimeDB", "Auth", "CRUD"],
+    "demoUrl": "https://live-forum-one.vercel.app",
+    "featured": false
+  }
+]

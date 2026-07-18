@@ -1,0 +1,52 @@
+{
+  "name": "Samuel Lyandro Saputra",
+  "nickname": "Samuel",
+  "title": "Fullstack Developer",
+  "contact": {
+    "email": "samuel.lyandrop@gmail.com",
+    "phone": "+62 895-3359-76374",
+    "location": "Surakarta, Indonesia"
+  },
+
+  "socials": {
+    "github": "https://github.com/LyanDSam",
+    "linkedin": "https://www.linkedin.com/in/samuel-lyandro-saputra-57b73b382/",
+    "instagram": "https://www.instagram.com/elyo0.o/"
+  },
+
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Laravel",
+    "Git",
+    "Figma",
+    "Vercell"
+  ],
+
+  "education":[ {
+    "school": "SMK Negeri 2 Surakarta",
+    "major": "Pengembangan Perangkat Lunak dan Gim",
+    "year": "2024 - Sekarang"
+  },
+  {
+    "school": "SMP Warga Surakarta",
+    "major": "-",
+    "year": " 2021 - 2024"
+  },
+  {
+    "school": "SD Warga Surakarta",
+    "major": "-",
+    "year": " 2015 - 2021"
+  }
+],
+
+  "stats": {
+    "projects": 4,
+    "experience": "-",
+    "certificates": 1
+  }
+}

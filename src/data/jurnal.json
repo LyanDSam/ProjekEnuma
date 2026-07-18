@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "date": "July 13, 2026",
+    "title": "Memulai Pelatihan Enuma pra-PKL [REACT]",
+    "category": "Pelatihan",
+    "content": "Hari ini saya diberikan materi tentang React JS. Di hari ini juga saya diminta untuk membuat web portofolio sederhana menggunakan React JS. Karena saya sudah pernah mempelajari react dan next js saya sangat familiar dan mudah memahami materi ini. Bahkan, saya mencoba styling menggunakan Tailwind CSS yang tidak diajarkan hari ini.",
+    "image": "https://i.ytimg.com/vi/ZNVRETPPW24/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CIAC0AWKAgwIABABGGUgZShlMA8=&rs=AOn4CLBA9SiYC1N4CLJ0m6knS1i8LiGn9A"
+  },
+  {
+    "id": "2",
+    "date": "July 14, 2026",
+    "title": "Pelatihan Enuma pra-PKL [SUPABASE & VERCEL]",
+    "category": "Pelatihan",
+    "content": "Materi hari ini adalah supabase dan vercel. Pada hari ini juga saya merasa familiar karena sudah pernah membuat projek bersama tim 4CodeBlack menggunakan supabase. Vercel dan Netlify pada dasarnya sama yaitu website hosting dan deployment menggunakan git hub. Namun, terdapat beberapa perbedaan fitur yang ditawarkan masing-masing platform tersebut. Saya pernah menggunakan vercel untuk projek pribadi saya yang menggunakan framework next.js. Tugas hari ini adalah mengembangkan pemanfaatan storage yang ada di supabase. Saya membuat website LiveForum yang berguna untuk berinteraksi antar pengguna.",
+    "image": "https://res.cloudinary.com/dgd5hddmx/image/upload/v1784369504/Screenshot_2026-07-18_171104_bumrpl.png"
+  },
+  {
+    "id": "3",
+    "date": "July 16, 2026",
+    "title": "Pelatihan Enuma pra-PKL [Antigravity, Thinkercad, dan 9router]",
+    "category": "Pelatihan",
+    "content": "Materi hari ini adalah antigravity, thinkercad, dan 9router. Pada hari ini juga saya merasa tidak familiar karena belum pernah menggunakan 9router dan tinkercad. Tugas hari ini adalah mengembangkan pemanfaatan antigravity, tinkercad, dan 9router. Kalau boleh jujur, hari ini hanya mengunduh dan mengunduh terus menerus. Tugas tinkercad kami diminta mengeksplor sendiri dan membuat sebuah objek. Saya awalnya kesuulitan dan saya mulai beradaptasi dan dapat membangun pion catur.",
+    "image": "https://res.cloudinary.com/dgd5hddmx/image/upload/v1784369810/Screenshot_2026-07-18_171620_g26exr.png"
+  },
+  {
+    "id": "4",
+    "date": "July 17, 2026",
+    "title": "Pelatihan Enuma pra-PKL [Wokwi dan firebase]",
+    "category": "Pelatihan",
+    "content": "Materi hari ini adalah wokwi dan firebase. Pada hari ini juga saya merasa familiar karena sudah pernah membuat projek bersama tim menggunakan firebase. Namun, saya baru pertama kali menggunakan wokwi. Tugas hari ini adalah mengembangkan pemanfaatan wokwi dan firebase. ",
+    "image": "https://res.cloudinary.com/dgd5hddmx/image/upload/v1784370027/Screenshot_2026-07-18_171955_rxvjao.png"
+  }
+]
